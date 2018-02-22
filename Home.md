@@ -1,0 +1,1 @@
+Selle projekti autorid on Mikk Õunmaa, Tarmo Riivo Tšernjavski ja Omar Purik.
