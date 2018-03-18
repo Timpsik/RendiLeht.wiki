@@ -1,4 +1,4 @@
 Selle projekti autorid on Mikk Õunmaa, Tarmo Riivo Tšernjavski ja Omar Purik.
-Testkeskkond: http://rendileht.epizy.com/
+Testkeskkond: http://rendilehtveeb.tk/
 
 Kontaktmeil: mikk.ounmaa@gmail.com, tarmorii@gmail.com
