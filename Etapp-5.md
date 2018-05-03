@@ -8,3 +8,4 @@
 * Autentimine (Smart ID)
 
 Kogu kasutusel olev kood on "branch"is nimega branch
+ctrl+F5 peaks lehe laadimise natuke kiiremaks tegema.
