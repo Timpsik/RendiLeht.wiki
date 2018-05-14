@@ -10,6 +10,4 @@ Kasutasime automaattestide loomiseks Seleniumi IDEt. Tegime kokku 10 testi.
 9. Korduma kippuvate küsimuste vaatamine
 10. Parooli muutmine
 
-
 ![](![](https://imgur.com/a/d7FIxji))
-![](https://imgur.com/a/d7FIxji)
