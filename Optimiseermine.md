@@ -5,13 +5,13 @@ Enne mobiilil:
 ![Enne mobiilil](https://i.imgur.com/BQ9645Y.png)
 
 Tehtud võtted ja nende mõju:
-![Võtted](https://i.imgur.com/EJQypbw.png)
+![Võtted](https://i.imgur.com/Gr5oPcH.png)
 
 Pärast arvutil:
 ![Pärast arvutil](https://i.imgur.com/ePqWJfj.png)
 
 Pärast mobiilil:
-![Pärast mobiilil](https://i.imgur.com/VARlzgY.png)
+![Pärast mobiilil](https://i.imgur.com/RatVmiB.png)
 
 **Võrdlus:**
 PageSpeedi näitaja muutus arvutil umbes 20p võrra ja mobiilil 35p võrra. Võrreldes algusega, kus pidi alla laadima ligi 60 ressurssi, siis nüüd peab alla laadima 21, mis on umbes 0.7-0.8MB võitu.
