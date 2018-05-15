@@ -14,4 +14,4 @@ Pärast mobiilil:
 ![Pärast mobiilil](https://i.imgur.com/RatVmiB.png)
 
 **Võrdlus:**
-PageSpeedi näitaja muutus arvutil umbes 20p võrra ja mobiilil 35p võrra. Võrreldes algusega, kus pidi alla laadima ligi 60 ressurssi, siis nüüd peab alla laadima 21, mis on umbes 0.7-0.8MB võitu.
+PageSpeedi näitaja muutus arvutil umbes 40p võrra ja mobiilil 35p võrra. Võrreldes algusega, kus pidi alla laadima ligi 60 ressurssi, siis nüüd peab mobiilil alla laadima 50, mis on umbes 0.3MB võitu. Arvutil laetakse alla ainult 21 ressurssi, mis on 0.8MB võitu. Märgatavalt on ka vähenened 
